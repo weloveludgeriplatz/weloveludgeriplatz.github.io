@@ -20,7 +20,7 @@ sections:
 
 
       Das Projekt sieht den öffentlichen Raum nicht nur als physischen Rahmen für das Sozialleben, sondern als ein Platz an dem sich Beziehungen und ein gemeinsames Narrativ, temporäre und adaptive Anpassungen eingeschlossen, formen können. Es ist ein offener Prozess, in dem das Projekt selbst Mittel zum Zweck wird Menschen und ihre verschiedenen Bedürfnisse und Vorstellungen miteinander zu verbinden.
-    style: violet
+    style: white_violet
   - type: paragraph
     content: >-
       ## Co-Design und Bau der Strukturen für den öffentlichen Raum 

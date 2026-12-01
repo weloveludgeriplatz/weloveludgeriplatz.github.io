@@ -25,6 +25,10 @@ sections:
       Fr. 17. Juli 18-20 Uhr
       Sa. 18. Juli 15-17 Uhr
     style: white_violet
+  - type: button
+    style: violet
+    text: Mehr zum Workshop
+    url: erfahrungen/
   - type: paragraph
     content: >-
       **Anmeldung & Infos:**

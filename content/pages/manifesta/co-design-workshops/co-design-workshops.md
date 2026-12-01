@@ -38,6 +38,10 @@ sections:
 
       St. Ludger, Ludgeriplatz 33, 47057 Duisburg
     style: white_orange
+  - type: button
+    style: orange
+    text: Mehr zum Workshop
+    url: erfahrungen/
   - type: paragraph
     content: >-
       **Anmeldung & Infos:** \

@@ -29,7 +29,6 @@ collections:
       path:
         widget: string
         label: "Path"
-        index_file: "_index"
     fields:
       - {
           label: "Layout",

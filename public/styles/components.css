@@ -241,14 +241,17 @@ a.button.var-violet::before {
   grid-column: span 6;
   position: relative;
   min-height: 200px;
+  max-height: 420px;
 }
 
 .txt-img-txt.left {
   margin-right: 16px;
+  max-height: initial;
 }
 
 .txt-img-txt.right {
   margin-left: 16px;
+  max-height: initial;
 }
 
 @media (max-width: 800px) {
@@ -320,10 +323,10 @@ a.button.var-violet::before {
 
 @media (min-width: 800px) {
   .txt-img-img.left {
-    border-radius: 0 12px 12px 0;
+    border-radius: 32px 12px 12px 0px;
   }
   .txt-img-img.right {
-    border-radius: 12px 0 0 12px;
+    border-radius: 12px 2px 0 12px;
   }
 }
 @media (max-width: 800px) {

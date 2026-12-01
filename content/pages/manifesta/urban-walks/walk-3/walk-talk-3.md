@@ -34,7 +34,7 @@ sections:
     alt: Bunte Pöller rund um den Platz
   - type: image-text
     style: orange
-    side: right
+    side: left
     content: >-
       ## **Kleine Kunst im öffentlichen Raum** 
 
@@ -46,7 +46,7 @@ sections:
     src: https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/6354056998/7be70be2c9c8f96b8671826edc7f4d34/20260821_185320.jpg?token=fp9alTuc4KWDMplaKoZkXnO6CSji_549zpfFwq-JD3r1ux8uyxiYnMMEvb20BPQjrgO0WRnVbl81AK3LNkdgymE_5wf7-EREwG1i6yYgbsSrOXH0onjz_RQNYj_7T3beZyya6KaPkOvR_yGXbl3wwwEYs5un6-e1fmXU6WI1qhQGxP_ey4MBk8ibKvMSMUiHSmhMVcWBlmou7xOf6VA5E15RTkGm7uP3GiUx4026DDxOMdizT5r9weD-W9R3I1x1
   - type: image-text
     style: violet
-    side: left
+    side: right
     content: >-
       **Sticker erzählen ihre eigenen Geschichten**
 
@@ -69,8 +69,8 @@ sections:
     alt: Walk & Talk vor Black Panther Tattoo Studios
     src: https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/6498840322/a7a66a10851c3f64688d692e360b7750/20260821_184124.jpg?token=fp9alTuc4KWDMplaKoZkXnO6CSji_549zpfFwq-JD3r1ux8uyxiYnMMEvb20BPQjrgO0WRnVbl81AK3LNkdgymE_5wf7-EREwG1i6yYgbsQl9YR0vm_ZRCSfE2tXq4nUfjcrwIBBFGndz_BHOdumlYrSzbx80rXzltqAEOXY23DTFURgv5mTjXXZtC5E29m7Xt0cThjx6h5fFx1DKo4M7LDIYKe9i_C7wiibiKuu4SYUf5Az-z67LE4tMHd-sfDe
   - type: image-text
-    style: orange
-    side: left
+    style: violet
+    side: right
     content: >-
       ## **Große Bilder, klare Botschaften**
 
@@ -103,5 +103,5 @@ sections:
 
 
       Der Ludgeriplatz ist eben nicht nur ein Platz. Er ist ein Stück gelebtes Neudorf – und manchmal lohnt es sich, einfach genauer hinzuschauen.
-    style: orange
+    style: white_violet
 ---

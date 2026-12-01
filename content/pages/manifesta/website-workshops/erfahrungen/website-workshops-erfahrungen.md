@@ -12,7 +12,7 @@ sections:
       ## Website Workshop
 
 
-      Im Rahmen der Workshops haben wir uns mit der Frage auseinandergesetzt, wie das Internet dabei helfen kann die eigene Arbeit sichtbar zu machen, Menschen vor Ort zu erreichen und deren Beteiligung anzuregen. 
+      Im Rahmen der Workshops haben wir uns mit der Frage auseinandergesetzt, wie das Internet dabei helfen kann die eigene Arbeit sichtbar zu machen, Menschen vor Ort zu erreichen und deren Beteiligung anzuregen.
 
 
       Hierfür haben nicht nur über allgemeine Struktur und Gestaltung gesprochen, sondern verschiedene Bedürfnisse und Erwartungen den dafür notwendigen Aufwänden gegenübergestellt.
@@ -21,19 +21,19 @@ sections:
       ## Erwartungen und Erfahrungen im Digitalen Raum
 
 
-      Im ersten Treffen haben wir uns dazu zunächst die Perspektive der Besucher versetzt und Erwartungen bezüglich Auftretens und Informationen festgehalten haben. Diese Vermutungen haben wir mit realen Websiten konfrontiert wodurch wir weitere Aspekte und Kriterien für eine vertrauensvolle und informative Gestaltung gesammelt und mit individuellen Erfahrungen der Teilnehmer verglichen haben. 
+      Im ersten Treffen haben wir uns dazu zunächst die Perspektive der Besucher versetzt und Erwartungen bezüglich Auftretens und Informationen festgehalten haben. Diese Vermutungen haben wir mit realen Websiten konfrontiert wodurch wir weitere Aspekte und Kriterien für eine vertrauensvolle und informative Gestaltung gesammelt und mit individuellen Erfahrungen der Teilnehmer verglichen haben.
 
 
       Zum Abschluss des ersten Treffens haben wir anhand des Beispiels eines lokalen Gemüseladens Skizzen entworfen und anhand der gesammelten punkte verglichen.
-    style: violet
+    style: white_violet
   - type: paragraph
     content: >-
-      ## Eine Digitale Steckwand, aber wie? 
+      ## Eine Digitale Steckwand, aber wie?
 
 
-      Im zweiten Treffen haben wir uns dann auf die Perspektive der Initiative fokussiert. Wir haben die Ergebnisse des ersten Treffens der Realität kleiner Gruppen mit beschränkten Mitteln entgegengestellt. Unter besonderer Berücksichtigung des Aufwandes und der Kenntnisse haben wir verschiedenen Möglichkeiten diskutiert und neue Lösungen gesucht, die in ihrem Umfang für Initiativen und kleinere Unternehmen angemessen und langfristig tragbar sind. 
+      Im zweiten Treffen haben wir uns dann auf die Perspektive der Initiative fokussiert. Wir haben die Ergebnisse des ersten Treffens der Realität kleiner Gruppen mit beschränkten Mitteln entgegengestellt. Unter besonderer Berücksichtigung des Aufwandes und der Kenntnisse haben wir verschiedenen Möglichkeiten diskutiert und neue Lösungen gesucht, die in ihrem Umfang für Initiativen und kleinere Unternehmen angemessen und langfristig tragbar sind.
 
 
       Hierbei tat sich das Gleichgewicht zwischen Aktualität der Informationen und dem Aufwand diese instand zu halten als besonderer Schwerpunkt heraus. Die Suche nach einer Lösung gegenwertige Ereignisse zu übermitteln, ohne dass diese nach Ablauf zu präsent bleiben und dadurch den Eindruck von Inaktivität vermitteln.
-    style: orange
+    style: white_orange
 ---

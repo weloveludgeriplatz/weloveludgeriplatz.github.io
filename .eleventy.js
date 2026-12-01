@@ -14,10 +14,27 @@ export default async function (eleventyConfig) {
 
   eleventyConfig.addGlobalData("eleventyComputed", {
     permalink: data => {
-      const path = data.page.inputPath;
+      const inputPath = data.page.inputPath;
 
-      if (data.page.fileSlug == 'sitemap') return '/sitemap.xml'
-      return path.replace('./content/pages', '').replace('_index.md', '').replace(/home\/?$/, '')
+      if (data.page.fileSlug === "sitemap") return "/sitemap.xml";
+
+      // Site root home page -> "/"
+      if (
+        inputPath === "./content/pages/home.md" ||
+        inputPath === "./content/pages/home/_index.md"
+      ) {
+        return "/";
+      }
+
+      return (
+        inputPath
+          .replace(/^\.\/content\/pages/, "")
+          // If a file lives inside a subfolder (e.g. /walk-2/wall-talk-2.md), drop the filename
+          .replace(/\/([^/]+)\/[^/]+\.md$/, "/$1/")
+          // Standard /_index.md or /<slug>.md at the current level
+          .replace(/\/_index\.md$/, "/")
+          .replace(/\.md$/, "/")
+      );
     }
   });
 
