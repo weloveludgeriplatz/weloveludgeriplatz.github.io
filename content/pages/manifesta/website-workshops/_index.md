@@ -9,7 +9,7 @@ sections:
   - type: paragraph
     style: white_orange
     content: >-
-      ## Website Workshop
+      # Website Workshop
 
 
       Im Rahmen der Workshops haben wir uns mit der Frage auseinandergesetzt, wie das Internet dabei helfen kann die eigene Arbeit sichtbar zu machen, Menschen vor Ort zu erreichen und deren Beteiligung anzuregen. 
@@ -18,7 +18,7 @@ sections:
       Hierfür haben nicht nur über allgemeine Struktur und Gestaltung gesprochen, sondern verschiedene Bedürfnisse und Erwartungen den dafür notwendigen Aufwänden gegenübergestellt.
   - type: paragraph
     content: >-
-      ## Erwartungen und Erfahrungen im Digitalen Raum 
+      ## Erwartungen und Erfahrungen im Digitalen Raum
 
 
       Im ersten Treffen haben wir uns dazu zunächst die Perspektive der Besucher versetzt und Erwartungen bezüglich Auftretens und Informationen festgehalten haben. Diese Vermutungen haben wir mit realen Websiten konfrontiert wodurch wir weitere Aspekte und Kriterien für eine vertrauensvolle und informative Gestaltung gesammelt und mit individuellen Erfahrungen der Teilnehmer verglichen haben. 
