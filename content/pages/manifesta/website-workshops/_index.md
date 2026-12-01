@@ -9,7 +9,7 @@ sections:
   - type: paragraph
     style: white_orange
     content: >-
-      # Website Workshop
+      ## Website Workshop
 
 
       Im Rahmen der Workshops haben wir uns mit der Frage auseinandergesetzt, wie das Internet dabei helfen kann die eigene Arbeit sichtbar zu machen, Menschen vor Ort zu erreichen und deren Beteiligung anzuregen. 
